@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Stickman Hook
+GenericName=Physics Grappling Arcade Game
+Comment=Swing across hooks using Space or Left Click
+Exec=stickman-hook
+Icon=stickman-hook
+Categories=Game;ArcadeGame;
+Terminal=false
